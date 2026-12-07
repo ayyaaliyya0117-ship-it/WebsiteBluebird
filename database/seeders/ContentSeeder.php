@@ -2,9 +2,7 @@
 
 namespace Database\Seeders;
 
-use App\Models\Applicant;
 use App\Models\Faq;
-use App\Models\JobVacancy;
 use App\Models\Testimonial;
 use Illuminate\Database\Seeder;
 
@@ -35,25 +33,5 @@ class ContentSeeder extends Seeder
             ]
         );
 
-        JobVacancy::updateOrCreate(
-            ['judul' => 'Pengemudi Taksi Bluebird'],
-            [
-                'lokasi' => 'Pool Siliwangi Depok',
-                'deskripsi' => 'Bergabunglah sebagai pengemudi taksi Bluebird di Pool Siliwangi Depok.',
-                'persyaratan' => "Usia minimal 23 tahun\nKTP & SIM A aktif\nHP Android min. RAM 4GB (Android 11+)",
-                'fasilitas' => "Jaminan kesehatan\nBeasiswa anak\nMess dengan loker",
-                'is_active' => true,
-            ]
-        );
-
-        Applicant::firstOrCreate(
-            ['nomor_hp' => '081234567890'],
-            [
-                'nama' => 'Contoh Pendaftar',
-                'umur' => 28,
-                'domisili' => 'Depok',
-                'status' => 'Menunggu',
-            ]
-        );
     }
 }
